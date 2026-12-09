@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-![test](https://makanicb.github.io/graphics/5_big_booms_christmas_card.png)
+{% include image.html file="5_big_booms_christmas_card.png" url="https://makanicb.github.io/graphics/5_big_booms_christmas_card.png" alt="test" caption="This is a sample caption" %}
 
 I am Makani Buckley, a computer science Ph.D. student studying at the Universityof Utah in the Scientific Computing and Imaging (SCI) institute.
 I received my bachelor's degree in 2026 at the University of Oregon where I
