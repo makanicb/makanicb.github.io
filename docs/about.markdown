@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-![test](images/5_big_booms_christmas_card.png)
+![A portrait of a handsome young man](images/portrait.png)
 
 I am Makani Buckley, a computer science Ph.D. student studying at the Universityof Utah in the Scientific Computing and Imaging (SCI) institute.
 I received my bachelor's degree in 2026 at the University of Oregon where I
